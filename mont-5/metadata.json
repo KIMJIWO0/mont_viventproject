@@ -1,0 +1,11 @@
+{
+  "name": "MONT",
+  "description": "AI-powered video planning platform designed to turn video ideas into structured, shootable video plans.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
